@@ -1,0 +1,42 @@
+:root{
+    --lavender-primary: #A78BFA;
+    --lavender-secondary: #6D28D9;
+    --lavender-bg: #F5F3FF;
+    --lavender-font: #312E81;
+}
+html,body{height:100%;}
+body{
+    background:var(--lavender-bg);
+    color:var(--lavender-font);
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.card {
+    border-radius: .75rem;
+    border: 1px solid rgba(109,40,217,0.08);
+    box-shadow: 0 6px 18px rgba(99,102,241,0.06);
+}
+.btn-primary{
+    background:var(--lavender-primary);
+    border-color:var(--lavender-primary);
+    color:white;
+    border-radius:.6rem;
+}
+.btn-primary:hover{ background: #8f6ef2; border-color:#8f6ef2 }
+.btn-secondary{ background:var(--lavender-secondary); border-color:var(--lavender-secondary); color:#fff; border-radius:.6rem }
+.btn-secondary:hover{ background: #5b1fc0 }
+.navbar{ background: linear-gradient(90deg,var(--lavender-primary), var(--lavender-secondary)); }
+.navbar .nav-link, .navbar .navbar-brand{ color: #fff !important }
+.card-header h1, .page-title{ color: var(--lavender-secondary); }
+table.table thead th{ background: #efe8ff; color:var(--lavender-font); border-bottom:1px solid rgba(109,40,217,0.08) }
+table.table tbody tr td{ vertical-align: middle }
+.table-actions{ display:flex; gap:.5rem }
+.rounded-card{ border-radius: .75rem; }
+.product-image{ max-width:64px; max-height:64px; object-fit:cover; border-radius:.5rem; }
+.pagination .page-link{ border-radius:.5rem; border-color: rgba(109,40,217,0.08) }
+.card-body{ background:white }
+.search-input{ max-width:360px }
+/* print-friendly */
+@media print{
+    .navbar, .btn, .no-print { display:none !important }
+    body { background: #fff }
+}

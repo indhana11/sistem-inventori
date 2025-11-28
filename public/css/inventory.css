@@ -1,0 +1,14 @@
+:root{
+  --primary:#6fb3f2; /* soft blue */
+  --muted:#f5f7fb; 
+  --card-bg:#ffffff;
+  --soft-gray:#eef3f8;
+}
+body{background:var(--muted);}
+.card{border-radius:12px;box-shadow:0 6px 18px rgba(31,45,61,0.06);}
+.btn{border-radius:8px}
+.table thead th{background:transparent;color:#1f2d3d;border-bottom:2px solid rgba(0,0,0,0.05)}
+.navbar{border-bottom:1px solid rgba(0,0,0,0.05)}
+.card .card-body h5{color:#1f2d3d}
+.container{max-width:1100px}
+@media (max-width:768px){.container{padding-left:12px;padding-right:12px}}
